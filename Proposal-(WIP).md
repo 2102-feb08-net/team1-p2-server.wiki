@@ -49,6 +49,7 @@ A website that allows users to loan books to other members of their community, m
    * zipCode
 
 * UserReview
+   * id
    * reviewerId
    * revieweeId
    * reviewScore (0 - 1 and converted to out of 5 stars)
