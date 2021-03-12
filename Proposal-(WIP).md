@@ -27,7 +27,7 @@ A website that allows users to loan books to other members of their community, m
    * loaneeId
    * pickupDate
    * returnDate
-   * LoadRequest
+   * loadRequest
    * ownedBookId
 
 * LoanedBooks (allow for multiple books to be loaned at once)
@@ -44,12 +44,7 @@ A website that allows users to loan books to other members of their community, m
    * country
    * zipCode
 
-* UserReview
-   * id
-   * reviewerId
-   * revieweeId
-   * reviewScore (0 - 1 and converted to out of 5 stars)
-   * reviewText
+
 
 ## User Stories:
 
@@ -64,3 +59,9 @@ A website that allows users to loan books to other members of their community, m
 * Recommendation system based on previously borrowed books.
 * Optional Secure dropoff using rental lockers with a specified locker and lock code.
 * Adding photos of the books to the listing (due to difficulty of validation).
+* UserReview
+   * id
+   * reviewerId
+   * revieweeId
+   * reviewScore (0 - 1 and converted to out of 5 stars)
+   * reviewText
