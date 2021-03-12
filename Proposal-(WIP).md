@@ -22,9 +22,9 @@ A website that allows users to loan books to other members of their community, m
    * ISBN CHECK(len=13)
    * Date Published
 * BookLoan
+   * id
    * loanerId
    * loaneeId
-   * loandedBooksId
    * pickupDate
    * dropOffDate
    * dropOffLocationId
@@ -33,7 +33,7 @@ A website that allows users to loan books to other members of their community, m
 
 * LoanedBooks (allow for multiple books to be loaned at once)
    * id
-   * bookLoadId
+   * bookLoanId
    * ownedBookId
    * dropoffLocation
    * addressId
