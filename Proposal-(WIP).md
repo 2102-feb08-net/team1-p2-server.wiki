@@ -27,7 +27,6 @@ A website that allows users to loan books to other members of their community, m
    * loaneeId
    * pickupDate
    * returnDate
-   * loanedBooksId
 * LoanedBooks (allow for multiple books to be loaned at once)
    * id
    * bookLoanId
