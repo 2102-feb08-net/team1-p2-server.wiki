@@ -58,10 +58,10 @@ A website that allows users to loan books to other members of their community, m
 
 
 ## MVP:
-Create an account
-Add books
-Create Loan Request
-Accept/Deny Request 
+* Create an account
+* Add books
+* Create Loan Request
+* Accept/Deny Request 
 
 ## Stretch goals:
 * Recommendation system based on previously borrowed books.
