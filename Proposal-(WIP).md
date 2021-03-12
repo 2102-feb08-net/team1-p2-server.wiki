@@ -43,8 +43,10 @@ A website that allows users to loan books to other members of their community, m
    * state
    * country
    * zipCode
-
-
+* Wishlist
+   * id
+   * userId
+   * bookId
 
 ## User Stories:
 A link to the user stories on our project board can be located [here](https://github.com/2102-feb08-net/team1-p2-server/projects/1).
@@ -54,11 +56,15 @@ A link to the user stories on our project board can be located [here](https://gi
 * Add books
 * Create Loan Request
 * Accept/Deny Request 
+* Search for books
+* Add Books to Wishlist to borrow
+
 
 ## Stretch goals:
 * Recommendation system based on previously borrowed books.
 * Optional Secure dropoff using rental lockers with a specified locker and lock code.
 * Adding photos of the books to the listing (due to difficulty of validation).
+* Notify user when a book on their wishlist is available to be borrowed.
 * UserReview
    * id
    * reviewerId
