@@ -62,3 +62,6 @@ Create an account
 Add books
 Create Loan Request
 Accept/Deny Request 
+
+## Stretch goals:
+* Recommendation system based on previously borrowed books.
