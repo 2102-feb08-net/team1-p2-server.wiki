@@ -14,6 +14,7 @@ A website that allows users to loan books to other members of their community, m
    * userId
    * condition (e.g. Like New, Good, etc.)
    * bookId
+   * available
 * Book
    * id
    * title
