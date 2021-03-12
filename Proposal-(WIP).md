@@ -14,7 +14,6 @@ A website that allows users to loan books to other members of their community, m
    * userId
    * condition (e.g. Like New, Good, etc.)
    * bookId
-   * photo (optional) (stretch goal due to difficulty of validation)
 * Book
    * id
    * title
@@ -65,3 +64,4 @@ A website that allows users to loan books to other members of their community, m
 ## Stretch goals:
 * Recommendation system based on previously borrowed books.
 * Optional Secure dropoff using rental lockers with a specified locker and lock code.
+* Adding photos of the books to the listing (due to difficulty of validation).
