@@ -58,6 +58,7 @@ A link to the user stories on our project board can be located [here](https://gi
 * Accept/Deny Request 
 * Search for books
 * Add Books to Wishlist to borrow
+* User login/logout
 
 
 ## Stretch goals:
