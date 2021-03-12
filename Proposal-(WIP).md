@@ -26,8 +26,7 @@ A website that allows users to loan books to other members of their community, m
    * loanerId
    * loaneeId
    * pickupDate
-   * dropOffDate
-   * dropOffLocationId
+   * returnDate
    * LoadRequest
    * ownedBookId
 
@@ -39,6 +38,7 @@ A website that allows users to loan books to other members of their community, m
    * addressId
    * lockerNumber
    * lockCode 
+
 * Address
    * id
    * address1
@@ -66,3 +66,4 @@ A website that allows users to loan books to other members of their community, m
 
 ## Stretch goals:
 * Recommendation system based on previously borrowed books.
+* Optional Secure dropoff using rental lockers
