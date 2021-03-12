@@ -33,8 +33,6 @@ A website that allows users to loan books to other members of their community, m
    * id
    * bookLoanId
    * ownedBookId
-   * dropoffLocation
-   * addressId
 
 * Address
    * id
