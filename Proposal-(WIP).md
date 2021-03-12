@@ -49,7 +49,7 @@ A website that allows users to loan books to other members of their community, m
 
 
 ## User Stories:
-
+A link to the user stories on our project board can be located [here](https://github.com/2102-feb08-net/team1-p2-server/projects/1).
 
 ## MVP:
 * Create an account
