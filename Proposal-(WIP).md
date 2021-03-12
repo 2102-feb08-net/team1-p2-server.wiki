@@ -71,3 +71,4 @@ A link to the user stories on our project board can be located [here](https://gi
    * revieweeId
    * reviewScore (0 - 1 and converted to out of 5 stars)
    * reviewText
+* User Avatars
