@@ -1,4 +1,4 @@
-# Communal Book Sharing Library aka “Bookmarx”
+* # Communal Book Sharing Library aka “Bookmarx”
 
 A website that allows users to loan books to other members of their community, much like the entire community is one interconnected library system. The users will be able to set their own books up for borrow which other users can search for and request to borrow. 
 
@@ -60,6 +60,7 @@ A link to the user stories on our project board can be located [here](https://gi
 * Search for books
 * Add Books to Wishlist to borrow
 * User login/logout
+* View borrowing history
 
 
 ## Stretch goals:
