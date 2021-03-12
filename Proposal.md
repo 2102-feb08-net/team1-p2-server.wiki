@@ -1,0 +1,64 @@
+# Communal Book Sharing Library aka “Bookmarx”
+
+A website that allows users to loan books to other members of their community, much like the entire community is one interconnected library system. The us
+
+## Database Tables:
+* Users
+   * id
+   * username
+   * password
+   * email
+   * addressId
+* OwnedBook
+   * id
+   * userId
+   * condition (e.g. Like New, Good, etc.)
+   * bookId
+   * photo (optional) (stretch goal due to difficulty of validation)
+* Book
+   * id
+   * title
+   * Author
+   * ISBN CHECK(len=13)
+   * Date Published
+* BookLoan
+   * loanerId
+   * loaneeId
+   * loandedBooksId
+   * pickupDate
+   * dropOffDate
+   * dropOffLocationId
+   * LoadRequest
+   * ownedBookId
+
+* LoanedBooks (allow for multiple books to be loaned at once)
+   * bookLoadId
+   * ownedBookId
+   * dropoffLocation
+   * id
+   * addressId
+   * lockerNumber
+   * lockCode 
+* Address
+   * id
+   * address1
+   * address2
+   * city
+   * state
+   * country
+   * zipCode
+
+* UserReview
+   * reviewerId
+   * revieweeId
+   * reviewScore (0 - 1 and converted to out of 5 stars)
+   * reviewText
+
+## User Stories:
+
+
+## MVP:
+Create an account
+Add books
+Create Loan Request
+Accept/Deny Request 
