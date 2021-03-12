@@ -29,12 +29,14 @@ A website that allows users to loan books to other members of their community, m
    * returnDate
    * loadRequest
    * ownedBookId
-
 * LoanedBooks (allow for multiple books to be loaned at once)
    * id
    * bookLoanId
    * ownedBookId
-
+* LoanRequest
+   * bookLoadId
+   * message
+   * acceptanceStatus (Accepted, Denied, Waiting for Response)
 * Address
    * id
    * address1
