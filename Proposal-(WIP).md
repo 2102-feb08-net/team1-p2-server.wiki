@@ -36,8 +36,6 @@ A website that allows users to loan books to other members of their community, m
    * ownedBookId
    * dropoffLocation
    * addressId
-   * lockerNumber
-   * lockCode 
 
 * Address
    * id
@@ -66,4 +64,4 @@ A website that allows users to loan books to other members of their community, m
 
 ## Stretch goals:
 * Recommendation system based on previously borrowed books.
-* Optional Secure dropoff using rental lockers
+* Optional Secure dropoff using rental lockers with a specified locker and lock code.
