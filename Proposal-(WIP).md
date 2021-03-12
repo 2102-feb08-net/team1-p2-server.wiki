@@ -1,6 +1,6 @@
 # Communal Book Sharing Library aka “Bookmarx”
 
-A website that allows users to loan books to other members of their community, much like the entire community is one interconnected library system. The us
+A website that allows users to loan books to other members of their community, much like the entire community is one interconnected library system. The users will be able to set their own books up for borrow which other users can search for and request to borrow. 
 
 ## Database Tables:
 * Users
