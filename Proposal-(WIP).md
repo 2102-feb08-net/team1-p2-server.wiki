@@ -32,10 +32,10 @@ A website that allows users to loan books to other members of their community, m
    * ownedBookId
 
 * LoanedBooks (allow for multiple books to be loaned at once)
+   * id
    * bookLoadId
    * ownedBookId
    * dropoffLocation
-   * id
    * addressId
    * lockerNumber
    * lockCode 
