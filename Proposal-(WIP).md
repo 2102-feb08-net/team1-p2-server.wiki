@@ -61,8 +61,8 @@ A link to the user stories on our project board can be located [here](https://gi
 * Search for books
 * Add Books to Wishlist to borrow
 * View borrowing history
-* Recommend books to users based on their history.
-* Retrieve photos of respective books from public internet APIs.
+* Recommend books to users based on their history
+* Retrieve photos of respective books from public internet APIs
 
 ## Stretch goals:
 * Recommendation system based on previously borrowed books.
