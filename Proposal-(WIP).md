@@ -1,4 +1,4 @@
-* # Communal Book Sharing Library aka “Bookmarx”
+* # Communal Book Sharing Library aka “Loose Leaf Community”
 
 A website that allows users to loan books to other members of their community, much like the entire community is one interconnected library system. The users will be able to set their own books up for borrow which other users can search for and request to borrow. 
 
