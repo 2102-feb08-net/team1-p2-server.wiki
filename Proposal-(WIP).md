@@ -61,7 +61,7 @@ A link to the user stories on our project board can be located [here](https://gi
 * Search for books
 * Add Books to Wishlist to borrow
 * View borrowing history
-* Recommend books to users based on their histort.
+* Recommend books to users based on their history.
 
 
 ## Stretch goals:
