@@ -18,13 +18,13 @@ A website that allows users to loan books to other members of their community, m
 * Book
    * id
    * title
-   * Author
-   * ISBN CHECK(len=13)
-   * Date Published
+   * author
+   * ISBN CHECK(len(ISBN)=13)
+   * datePublished
 * BookLoan
    * id
-   * loanerId
-   * loaneeId
+   * lenderId
+   * borrowerId
    * pickupDate
    * returnDate
 * LoanedBooks (allow for multiple books to be loaned at once)
