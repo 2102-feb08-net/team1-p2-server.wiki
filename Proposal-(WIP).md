@@ -54,13 +54,12 @@ A link to the user stories on our project board can be located [here](https://gi
 
 ## MVP:
 * Create an account
-* Login/Logout
+* User Login/Logout
 * Add books
 * Create Loan Request
 * Accept/Deny Request 
 * Search for books
 * Add Books to Wishlist to borrow
-* User login/logout
 * View borrowing history
 
 
